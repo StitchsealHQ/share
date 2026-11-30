@@ -159,6 +159,8 @@ h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
 .pd-opts { margin: 32px 0; }
 .pd-images { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .pd-images img { width: 100%; display: block; background: var(--paper); }
+.pd-images.long { grid-template-columns: 1fr; gap: 0; max-width: 860px; }
+.pd-desc { margin-top: 20px; color: var(--ink-2); font-size: 15px; }
 
 /* CTA 띠 */
 .cta { background: var(--ink); color: var(--white); padding: 88px 0; }
