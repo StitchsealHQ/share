@@ -128,6 +128,38 @@ h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
 .notes li + li { margin-top: 6px; }
 .notes li::before { content: ""; position: absolute; left: 0; top: 11px; width: 4px; height: 1px; background: var(--ink-3); }
 
+/* 상품 카드 */
+.count { font-size: 14px; color: var(--ink-3); }
+.pgrid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 40px 20px; }
+.pcard { display: flex; flex-direction: column; }
+.pimg { display: block; aspect-ratio: 1 / 1; background: var(--paper); overflow: hidden; }
+.pimg img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity 150ms var(--ease); }
+.pcard:hover .pimg img { opacity: 0.88; }
+.pbrand { margin-top: 14px; font-family: var(--latin); font-size: 12px; font-weight: 500; letter-spacing: 0.04em; color: var(--ink-3); }
+.pname { margin-top: 4px; font-size: 15px; font-weight: 500; line-height: 1.5; }
+.pprice { margin-top: 6px; font-size: 15px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pcolors { margin-top: 4px; font-size: 13px; color: var(--ink-3); }
+
+/* 상품 상세 */
+.crumb { padding: 24px 0 0; font-size: 13px; color: var(--ink-3); }
+.crumb a:hover { color: var(--ink); }
+.pd { padding: 32px 0 96px; background: var(--white); }
+.pd-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+.gallery .main { aspect-ratio: 1 / 1; background: var(--paper); }
+.gallery .main img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumbs { margin-top: 12px; display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; }
+.thumb { padding: 0; border: 1px solid transparent; background: var(--paper); cursor: pointer; aspect-ratio: 1 / 1; transition: border-color 150ms var(--ease); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb.on, .thumb:hover { border-color: var(--ink); }
+.thumb:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.buy { position: sticky; top: 104px; }
+.buy .pbrand { margin-top: 0; }
+.pd-title { margin-top: 8px; font-size: clamp(24px, 2.6vw, 32px); }
+.pd-price { margin-top: 16px; font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.pd-opts { margin: 32px 0; }
+.pd-images { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.pd-images img { width: 100%; display: block; background: var(--paper); }
+
 /* CTA 띠 */
 .cta { background: var(--ink); color: var(--white); padding: 88px 0; }
 .cta .wrap { display: flex; justify-content: space-between; align-items: end; gap: 32px; flex-wrap: wrap; }
@@ -155,6 +187,9 @@ h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
   .steps li span { grid-column: 2; }
   .steps em { grid-row: span 2; }
   .cells { grid-template-columns: repeat(2, 1fr); }
+  .pgrid { grid-template-columns: repeat(2, 1fr); }
+  .pd-grid { grid-template-columns: 1fr; gap: 40px; }
+  .buy { position: static; }
   .foot { grid-template-columns: 1fr 1fr; row-gap: 40px; }
   .foot > :last-child { grid-column: 1 / -1; }
 }
@@ -171,6 +206,8 @@ h3 { font-size: 19px; font-weight: 600; letter-spacing: -0.01em; }
   .facts > div:nth-child(3) { padding-left: 0; }
   .rows > li, .rows > div { grid-template-columns: 1fr; gap: 12px; }
   .cells, .cells.two { grid-template-columns: 1fr; }
+  .pgrid { gap: 32px 16px; }
+  .pd-images { grid-template-columns: 1fr; }
   .foot { grid-template-columns: 1fr; }
   .table th { width: 104px; }
 }
