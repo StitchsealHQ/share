@@ -2,206 +2,96 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff">
+<meta name="robots" content="noindex, nofollow">
 <title>티아이브이(TIV) — 해외직구 대행 · 전자상거래 소매</title>
-<meta name="description" content="티아이브이(TIV)는 해외 의류·패션잡화와 화장품을 대신 구매해 국내로 배송하는 직구대행·전자상거래 소매 사업자입니다.">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-
-<style>
-  :root {
-    --ink: #111111;
-    --ink-2: #4a4a4a;
-    --ink-3: #8a8a8a;
-    --line: #111111;
-    --hair: rgba(17,17,17,0.12);
-    --paper: #f5f5f5;
-    --white: #ffffff;
-    --font: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
-    --latin: 'Helvetica Neue', Helvetica, Arial, 'Pretendard Variable', Pretendard, sans-serif;
-    --ease: cubic-bezier(0.2, 0, 0, 1);
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body { font-family: var(--font); color: var(--ink); background: var(--white); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; word-break: keep-all; }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
-  a { color: inherit; }
-  a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-
-  /* Header */
-  header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--hair); }
-  .head-in { display: flex; justify-content: space-between; align-items: center; height: 68px; }
-  .logo { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
-  .logo b { font-family: var(--latin); font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
-  .logo span { font-size: 13px; color: var(--ink-3); }
-  nav ul { display: flex; gap: 32px; list-style: none; }
-  nav a { font-size: 15px; color: var(--ink-2); text-decoration: none; transition: color 150ms var(--ease); }
-  nav a:hover { color: var(--ink); }
-
-  /* Hero / 회사소개 */
-  .hero { display: grid; grid-template-columns: 1fr 440px; gap: 80px; align-items: center; padding: 112px 0 120px; }
-  .eyebrow { font-family: var(--latin); font-size: 14px; color: var(--ink-3); margin-bottom: 24px; }
-  h1 { font-size: clamp(32px, 4.2vw, 50px); font-weight: 600; line-height: 1.3; letter-spacing: -0.03em; }
-  .hero .lead { margin-top: 28px; font-size: 17px; color: var(--ink-2); max-width: 32em; }
-
-  .overview { border-top: 2px solid var(--line); }
-  .overview caption { text-align: left; font-size: 14px; font-weight: 600; padding-bottom: 12px; caption-side: top; }
-  .overview { width: 100%; border-collapse: collapse; }
-  .overview th, .overview td { text-align: left; vertical-align: top; padding: 14px 0; border-bottom: 1px solid var(--hair); font-size: 15px; }
-  .overview th { width: 96px; font-weight: 400; color: var(--ink-3); }
-  .overview td { color: var(--ink); }
-
-  /* Sections */
-  section { padding: 104px 0; border-top: 1px solid var(--hair); }
-  .sec { display: grid; grid-template-columns: 240px 1fr; gap: 48px; }
-  h2 { font-size: 28px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.35; }
-  h2 small { display: block; margin-top: 6px; font-family: var(--latin); font-size: 14px; font-weight: 400; letter-spacing: 0; color: var(--ink-3); }
-
-  /* 사업분야 — 2단 설명 */
-  .biz-list { border-top: 2px solid var(--line); }
-  .biz-row { display: grid; grid-template-columns: 220px 1fr; gap: 32px; padding: 32px 0; border-bottom: 1px solid var(--hair); }
-  .biz-row h3 { font-size: 20px; font-weight: 600; letter-spacing: -0.01em; }
-  .biz-row h3 span { display: block; margin-top: 4px; font-family: var(--latin); font-size: 13px; font-weight: 400; color: var(--ink-3); }
-  .biz-row p { color: var(--ink-2); }
-
-  /* 취급품목 — 표 */
-  .items { width: 100%; border-collapse: collapse; border-top: 2px solid var(--line); }
-  .items th, .items td { text-align: left; padding: 16px 16px 16px 0; border-bottom: 1px solid var(--hair); font-size: 15px; vertical-align: top; }
-  .items thead th { font-size: 13px; font-weight: 500; color: var(--ink-3); padding-top: 12px; padding-bottom: 12px; }
-  .items tbody th { width: 160px; font-weight: 600; }
-  .items td:first-of-type { width: 160px; }
-  .items td.desc { color: var(--ink-2); }
-  .items tr.group-end > * { border-bottom-color: var(--line); }
-
-  /* 이용안내 — 가로 흐름 */
-  #guide .sec { grid-template-columns: 1fr; gap: 40px; }
-  .flow { display: grid; grid-template-columns: repeat(5, 1fr); border-top: 2px solid var(--line); list-style: none; }
-  .flow li { position: relative; padding: 24px 24px 24px 0; }
-  .flow li + li { padding-left: 24px; border-left: 1px solid var(--hair); }
-  .flow b { display: block; font-size: 16px; font-weight: 600; }
-  .flow span { display: block; margin-top: 6px; font-size: 14px; color: var(--ink-2); line-height: 1.6; }
-  .flow em { display: block; font-style: normal; font-family: var(--latin); font-size: 13px; color: var(--ink-3); margin-bottom: 12px; }
-  .note { margin-top: 20px; font-size: 13px; color: var(--ink-3); }
-
-  /* Footer */
-  footer { background: var(--paper); border-top: 1px solid var(--hair); padding: 56px 0 64px; }
-  .foot { display: grid; grid-template-columns: 240px 1fr; gap: 48px; }
-  .foot .logo b { font-size: 18px; }
-  .biz-info { display: grid; grid-template-columns: 120px 1fr; gap: 6px 16px; font-size: 14px; }
-  .biz-info dt { color: var(--ink-3); }
-  .biz-info dd { color: var(--ink-2); font-variant-numeric: tabular-nums; }
-  .copy { margin-top: 32px; font-size: 13px; color: var(--ink-3); }
-
-  @media (max-width: 960px) {
-    .hero { grid-template-columns: 1fr; gap: 56px; padding: 72px 0 88px; }
-    .flow { grid-template-columns: 1fr; }
-    .flow li, .flow li + li { padding: 20px 0; border-left: 0; border-bottom: 1px solid var(--hair); display: grid; grid-template-columns: 40px 1fr; column-gap: 8px; }
-    .flow li em { margin: 0; grid-row: span 2; }
-  }
-  @media (max-width: 760px) {
-    .wrap { padding: 0 20px; }
-    nav { display: none; }
-    section { padding: 72px 0; }
-    .sec, .foot { grid-template-columns: 1fr; gap: 28px; }
-    .biz-row { grid-template-columns: 1fr; gap: 12px; }
-    .items thead { display: none; }
-    .items tbody th, .items td:first-of-type { width: auto; }
-    .biz-info { grid-template-columns: 104px 1fr; }
-  }
-</style>
+<meta name="description" content="티아이브이(TIV)는 해외 의류·패션잡화와 화장품을 대신 구매해 국내로 배송하는 해외직구 대행·전자상거래 소매 사업자입니다.">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-  <div class="wrap head-in">
-    <a class="logo" href="#about"><b>TIV</b><span>티아이브이</span></a>
-    <nav aria-label="주요 메뉴">
-      <ul>
-        <li><a href="#about">회사소개</a></li>
-        <li><a href="#business">사업분야</a></li>
-        <li><a href="#items">취급품목</a></li>
-        <li><a href="#guide">이용안내</a></li>
-      </ul>
-    </nav>
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html"><b>TIV</b><span>티아이브이</span></a>
+    <nav aria-label="주요 메뉴"><ul class="gnb"><li><a href="about.html">회사소개</a><ul class="sub"><li><a href="about.html#overview">회사 개요</a></li><li><a href="about.html#work">하는 일</a></li><li><a href="about.html#location">사업장 정보</a></li></ul></li><li><a href="business.html">사업분야</a><ul class="sub"><li><a href="business.html#agency">해외직구 대행</a></li><li><a href="business.html#retail">온라인 소매</a></li></ul></li><li><a href="products.html">상품</a><ul class="sub"><li><a href="products.html#fashion">의류·패션잡화</a></li><li><a href="products.html#beauty">화장품·뷰티</a></li></ul></li><li><a href="guide.html">이용안내</a><ul class="sub"><li><a href="guide.html#order">주문 절차</a></li><li><a href="guide.html#shipping">배송 안내</a></li><li><a href="guide.html#customs">통관 안내</a></li></ul></li><li><a class="btn dark sm" href="products.html">상품 보기</a></li></ul></nav>
   </div>
 </header>
-
 <main>
-  <div class="wrap hero" id="about">
-    <div>
-      <p class="eyebrow">Overseas fashion &amp; beauty sourcing</p>
-      <h1>해외 패션·뷰티 상품을<br>국내 고객에게 전합니다</h1>
-      <p class="lead">티아이브이는 해외 쇼핑몰의 의류·패션잡화와 화장품을 고객을 대신해 구매하고, 국제 배송과 수입 통관을 거쳐 국내 주소지까지 전달하는 해외직구 대행·온라인 소매 회사입니다.</p>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="kicker">TIV — Overseas fashion &amp; beauty</p>
+    <h1>해외 패션·뷰티 상품을<br>대신 사서 보내드립니다</h1>
+    <p class="lead">티아이브이는 해외 쇼핑몰의 의류·패션잡화와 화장품을 고객을 대신해 구매하고, 국제 배송과 수입 통관을 거쳐 국내 주소지까지 전달합니다.</p>
+    <div class="actions">
+      <a class="btn dark" href="products.html">상품 보기</a>
+      <a class="more" href="guide.html">이용안내</a>
     </div>
-    <table class="overview">
-      <caption>회사 개요</caption>
-      <tbody>
-        <tr><th scope="row">회사명</th><td>티아이브이(TIV)</td></tr>
-        <tr><th scope="row">설립</th><td>2023년 10월</td></tr>
-        <tr><th scope="row">대표</th><td>양종진</td></tr>
-        <tr><th scope="row">사업분야</th><td>해외직구 대행, 온라인 소매</td></tr>
-        <tr><th scope="row">취급품목</th><td>의류·패션잡화, 화장품·뷰티</td></tr>
-        <tr><th scope="row">소재지</th><td>서울특별시 강북구</td></tr>
-      </tbody>
-    </table>
   </div>
+</section>
 
-  <section id="business">
-    <div class="wrap sec">
-      <h2>사업분야<small>Business</small></h2>
-      <div class="biz-list">
-        <div class="biz-row">
-          <h3>해외직구 대행<span>Purchase agency</span></h3>
-          <p>고객이 원하는 해외 상품을 대신 구매합니다. 현지 결제와 국제 배송, 수입 통관을 처리해 국내 주소지로 보내드립니다.</p>
-        </div>
-        <div class="biz-row">
-          <h3>온라인 소매<span>Online retail</span></h3>
-          <p>해외 브랜드의 패션·뷰티 상품을 직접 골라 온라인으로 판매합니다.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="wrap">
+  <dl class="facts">
+    <div><dt>Founded</dt><dd>2023년 10월</dd></div>
+    <div><dt>Business</dt><dd>해외직구 대행 · 온라인 소매</dd></div>
+    <div><dt>Products</dt><dd>패션 · 뷰티</dd></div>
+    <div><dt>Location</dt><dd>서울 강북구</dd></div>
+  </dl>
+</div>
 
-  <section id="items">
-    <div class="wrap sec">
-      <h2>취급품목<small>Categories</small></h2>
-      <table class="items">
-        <thead><tr><th scope="col">구분</th><th scope="col">품목</th><th scope="col">내용</th></tr></thead>
-        <tbody>
-          <tr><th scope="row" rowspan="3">패션</th><td>의류</td><td class="desc">상의, 하의, 아우터</td></tr>
-          <tr><td>가방 · 신발</td><td class="desc">가방, 지갑, 신발</td></tr>
-          <tr class="group-end"><td>액세서리</td><td class="desc">모자, 벨트, 주얼리 등 패션잡화</td></tr>
-          <tr><th scope="row" rowspan="3">뷰티</th><td>스킨케어</td><td class="desc">기초 화장품</td></tr>
-          <tr><td>메이크업</td><td class="desc">색조 화장품</td></tr>
-          <tr><td>바디 · 헤어</td><td class="desc">바디케어, 헤어케어 제품</td></tr>
-        </tbody>
-      </table>
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head-row">
+      <div><p class="kicker">Business</p><h2>두 가지 방식으로 판매합니다</h2></div>
+      <a class="more" href="business.html">사업분야</a>
     </div>
-  </section>
+    <div class="cells two">
+      <a href="business.html#agency"><span class="en">Purchase agency</span><h3>해외직구 대행</h3><p>고객이 원하는 해외 상품을 대신 구매해 국제 배송과 수입 통관을 거쳐 보내드립니다.</p></a>
+      <a href="business.html#retail"><span class="en">Online retail</span><h3>온라인 소매</h3><p>해외 브랜드의 패션·뷰티 상품을 직접 골라 온라인으로 판매합니다.</p></a>
+    </div>
+  </div>
+</section>
 
-  <section id="guide">
-    <div class="wrap sec">
-      <h2>이용안내<small>How to order</small></h2>
-      <div>
-        <ol class="flow">
-          <li><em>1</em><b>주문 접수</b><span>상품, 옵션, 수량 확인</span></li>
-          <li><em>2</em><b>결제</b><span>상품 대금과 배송비 결제</span></li>
-          <li><em>3</em><b>현지 구매</b><span>해외 판매처에서 구매</span></li>
-          <li><em>4</em><b>국제 배송 · 통관</b><span>국제 배송 후 수입 통관</span></li>
-          <li><em>5</em><b>국내 배송</b><span>고객 주소지로 발송</span></li>
-        </ol>
-        <p class="note">관부가세는 수입 통관 시 관련 법령에 따라 부과될 수 있습니다.</p>
-      </div>
+<section class="section gray">
+  <div class="wrap">
+    <div class="sec-head-row">
+      <div><p class="kicker">Products</p><h2>패션과 뷰티 상품을 다룹니다</h2></div>
+      <a class="more" href="products.html">상품</a>
     </div>
-  </section>
+    <div class="cells two">
+      <a href="products.html#fashion"><span class="en">Fashion</span><h3>의류 · 패션잡화</h3><ul class="items"><li>의류</li><li>가방 · 신발</li><li>액세서리</li></ul></a>
+      <a href="products.html#beauty"><span class="en">Beauty</span><h3>화장품 · 뷰티</h3><ul class="items"><li>스킨케어</li><li>메이크업</li><li>바디 · 헤어</li></ul></a>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="sec-head-row">
+      <div><p class="kicker">How to order</p><h2>주문부터 수령까지</h2></div>
+      <a class="more" href="guide.html">이용안내</a>
+    </div>
+    <ol class="steps">
+  <li><em>01</em><b>주문 접수</b><span>상품, 옵션, 수량 확인</span></li>
+  <li><em>02</em><b>결제</b><span>상품 대금과 배송비 결제</span></li>
+  <li><em>03</em><b>현지 구매</b><span>해외 판매처에서 구매</span></li>
+  <li><em>04</em><b>국제 배송 · 통관</b><span>국제 배송 후 수입 통관</span></li>
+  <li><em>05</em><b>국내 배송</b><span>고객 주소지로 발송</span></li>
+</ol>
+  </div>
+</section>
+
 </main>
-
-<footer>
-  <div class="wrap foot">
-    <div><span class="logo"><b>TIV</b><span>티아이브이</span></span></div>
-    <div>
-      <dl class="biz-info">
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="logo" href="index.html"><b>TIV</b><span>티아이브이</span></a></div>
+      <ul class="fnav">
+        <li><a href="about.html">회사소개</a></li>
+        <li><a href="business.html">사업분야</a></li>
+        <li><a href="products.html">상품</a></li>
+        <li><a href="guide.html">이용안내</a></li>
+      </ul>
+      <dl class="biz">
         <dt>상호</dt><dd>티아이브이(TIV)</dd>
         <dt>대표자</dt><dd>양종진</dd>
         <dt>사업자등록번호</dt><dd>315-16-02352</dd>
@@ -209,10 +99,9 @@
         <dt>업태</dt><dd>도매 및 소매업</dd>
         <dt>종목</dt><dd>전자상거래 소매업, 해외직구대행업</dd>
       </dl>
-      <p class="copy">© 2026 TIV. All rights reserved.</p>
     </div>
+    <p class="copy">© 2026 TIV. All rights reserved.</p>
   </div>
 </footer>
-
 </body>
 </html>
